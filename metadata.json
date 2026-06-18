@@ -1,0 +1,6 @@
+{
+  "name": "AgroAgenda AI",
+  "description": "An AI-powered planning tool for agricultural management, allowing farmers and teams to upload planting schedules, harvest notes, or farm management plans to generate a structured and actionable agricultural task agenda and timeline, featuring an integrated agricultural facilitator AI advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
